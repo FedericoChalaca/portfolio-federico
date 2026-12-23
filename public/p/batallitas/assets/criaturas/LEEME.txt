@@ -1,0 +1,8 @@
+Aquí van las imágenes de las criaturas (PNG con fondo transparente, mirando hacia la derecha).
+
+1. Guarda la imagen aquí, por ejemplo: gotin.png
+2. Abre src/config/arte.json y pon la ruta en la criatura que corresponde:
+     "criatura-gotin": "assets/criaturas/gotin.png"
+3. Recarga el juego. Lo que quede en null sigue usando el dibujo de prueba.
+
+Tamaño recomendado: 512 x 512 px. El juego la ajusta sola.
