@@ -16,6 +16,8 @@ export interface Project {
     tags: string[];
     githubUrl?: string; // omitted when the repository is private
     demoUrl?: string;
+    demoLabel?: string; // button text when the link is not a website (a store page, a download); 'Ver sitio' by default
+    caseStudy?: { note: string; role: string; did: string[] }; // short write-up for work without a public link, or made for someone else's business
     previews?: { desktop: string; mobile: string }; // WebP captures in /public/previews (960x600 and 390x844)
 }
 

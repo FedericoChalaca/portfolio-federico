@@ -42,7 +42,7 @@ export function goToProject(hash: string) {
 }
 
 const rawGroups = [
-  { title: 'Sitios en vivo', items: projects.filter((p) => p.previews).map((p) => ({ id: p.id, title: p.title, note: p.description })) },
+  { title: 'Destacados', items: projects.filter((p) => p.previews).map((p) => ({ id: p.id, title: p.title, note: p.description })) },
   { title: 'Más proyectos', items: projects.filter((p) => !p.previews).map((p) => ({ id: p.id, title: p.title, note: p.description })) },
   { title: 'Mi IA personal', items: [{ id: 'nimbo', title: personalAi.name, note: personalAi.heading }] },
 ];

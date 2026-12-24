@@ -22,7 +22,7 @@ export const personalInfo: PersonalInfo = {
     ],
     bio: [
         '¡Hola! Soy Federico Martinez, desarrollador front-end en Medellín y estudiante de octavo semestre de Ingeniería de Sistemas. Diseño y construyo sitios y aplicaciones web con React y TypeScript: rápidas, accesibles y pensadas primero para el celular.',
-        'He hecho landings y portafolios para marcas y creativos, apps web y herramientas que la gente usa en eventos reales, como un bingo que se juega desde el celular. Cuido los detalles que se notan: animaciones con sentido, modo oscuro, buen rendimiento y textos claros.',
+        'He hecho landings y portafolios para marcas y creativos, apps web y herramientas que la gente usa en eventos reales, como un bingo que se juega desde el celular. También publiqué Ordena, un juego 3D para Windows. Cuido los detalles que se notan: animaciones con sentido, modo oscuro, buen rendimiento y textos claros.',
         'Antes de programar me gusta entender cómo funciona el negocio: quién hace qué y dónde se pierde tiempo. Cuando el proyecto lo pide, también hago el backend con Node.js, .NET o Supabase para que todo funcione de punta a punta.',
     ],
     tagline: 'Diseño y desarrollo sitios y apps web que se ven bien y funcionan: landings, portafolios, apps y sistemas de gestión.',
@@ -142,6 +142,100 @@ export const projects: Project[] = [
         previews: { desktop: '/previews/macla-desktop.webp', mobile: '/previews/macla-mobile.webp' },
     },
     {
+        id: 'alavuelta',
+        title: 'alavuelta',
+        description: 'App de domicilios de barrio: escribes tu lista, ofreces un valor y un vecino compra por ti.',
+        longDescription: 'App web instalable para mandados de barrio: escribes tu lista, ofreces el valor del domicilio y un vecino compra por ti. Los pagos están en modo de prueba.',
+        status: 'En Progreso',
+        tags: ['React', 'TypeScript', 'Firebase', 'PWA', 'Mapas'],
+        caseStudy: {
+            note: 'Sin enlace público por ahora',
+            role: 'Idea, diseño y desarrollo',
+            did: [
+                'Vistas para quien pide, el domiciliario, la tienda y la operación.',
+                'Seguimiento del pedido en un mapa y entrega con código.',
+                'Reglas de seguridad de la base de datos con pruebas automáticas.',
+            ],
+        },
+        previews: { desktop: '/previews/alavuelta-desktop.webp', mobile: '/previews/alavuelta-mobile.webp' },
+    },
+    {
+        id: 'alza-arquitectura',
+        title: 'Alza Arquitectura',
+        description: 'Sitio web en WordPress para un estudio de arquitectura de Medellín.',
+        longDescription: 'Sitio web para Alza Arquitectura, un estudio de Medellín. Es un trabajo para un negocio aparte, que hizo el diseño: yo me encargué del montaje.',
+        status: 'Completado',
+        tags: ['WordPress', 'Elementor', 'ACF', 'Figma'],
+        demoUrl: 'https://alzaarq.com/',
+        caseStudy: {
+            note: 'Trabajo para un negocio aparte',
+            role: 'Montaje en WordPress',
+            did: [
+                'Ocho páginas montadas a partir del diseño en Figma.',
+                'Proyectos, servicios y equipo que se editan desde el panel, sin tocar el diseño.',
+                'Adaptación a tablet y celular.',
+            ],
+        },
+        previews: { desktop: '/previews/alzarq-desktop.webp', mobile: '/previews/alzarq-mobile.webp' },
+    },
+    {
+        id: 'services-cleaning-plus',
+        title: 'Services Cleaning Plus',
+        description: 'Sitio web en inglés para una empresa de limpieza comercial en Florida, Estados Unidos.',
+        longDescription: 'Sitio en inglés para una empresa de limpieza comercial que atiende gimnasios, centros de entrenamiento y oficinas en Sarasota, Venice y Bradenton (Florida).',
+        status: 'En Progreso',
+        tags: ['Sitio web', 'Inglés', 'Cotizaciones', 'SEO local'],
+        caseStudy: {
+            note: 'Sin enlace público por ahora',
+            role: 'Diseño y desarrollo',
+            did: [
+                'Página con servicios, forma de trabajo y zonas que cubren.',
+                'Formulario para pedir cotización.',
+                'SEO local para las tres ciudades.',
+            ],
+        },
+        previews: { desktop: '/previews/cleaningplus-desktop.webp', mobile: '/previews/cleaningplus-mobile.webp' },
+    },
+    {
+        id: 'almu',
+        title: 'Almü',
+        description: 'Demo de landing para Almü, almuerzos caseros a domicilio en Medellín.',
+        longDescription: 'Propuesta de landing para Almü, almuerzos caseros por tiquetera en Medellín. Es una demo, no el sitio oficial de Almü.',
+        status: 'Completado',
+        tags: ['Landing', 'Demo', 'WhatsApp', 'Responsive'],
+        caseStudy: {
+            note: 'Sin enlace público por ahora',
+            role: 'Diseño y desarrollo',
+            did: [
+                'Tres menús con su precio y lo que trae cada plato.',
+                'Buscador de barrios para saber si llega el domicilio.',
+                'Pedidos por WhatsApp.',
+            ],
+        },
+        previews: { desktop: '/previews/almu-desktop.webp', mobile: '/previews/almu-mobile.webp' },
+    },
+    {
+        id: 'ordena',
+        title: 'Ordena',
+        description: 'Juego 3D en primera persona para Windows: mira la foto y lleva cada cosa a su lugar.',
+        longDescription: 'Juego tranquilo de ordenar, con cuatro lugares: un loft, una estación lunar con poca gravedad, una mansión y una cabaña nevada. Más de 300 objetos con su propio peso y sonido, modo contrarreloj, español e inglés y soporte para mando. Es una versión de prueba gratuita en itch.io.',
+        status: 'En Progreso',
+        tags: ['Godot', 'Blender', 'Videojuego', '3D'],
+        demoUrl: 'https://federicochalaca.itch.io/ordena',
+        demoLabel: 'Ver en itch.io',
+        previews: { desktop: '/previews/ordena-desktop.webp', mobile: '/previews/ordena-mobile.webp' },
+    },
+    {
+        id: 'trazo',
+        title: 'Trazo',
+        description: 'App web para que estudiantes aprendan a usar IA en su carrera, con práctica real.',
+        longDescription: 'Escribes un prompt de un caso real, la app te dice al instante qué le falta y sales con una ruta de siete días. La revisión sigue reglas fijas, no IA: por eso es inmediata, gratis y funciona sin conexión después de la primera visita. La hice para un reto del hackatón de Órbita LATAM.',
+        status: 'Completado',
+        tags: ['React', 'TypeScript', 'Three.js', 'Educación'],
+        demoUrl: 'https://trazo-one-navy.vercel.app/',
+        previews: { desktop: '/previews/trazo-desktop.webp', mobile: '/previews/trazo-mobile.webp' },
+    },
+    {
         id: 'parchate',
         title: 'Párchate',
         description: 'Landing de mi marca de ropa pintada a mano con cloro y pintura, donde cada pieza es 1 de 1.',
@@ -182,6 +276,46 @@ export const projects: Project[] = [
         githubUrl: 'https://github.com/zteve0/AppHibridaEntrga2',
         demoUrl: 'https://zteve0.github.io/AppHibridaEntrga2/',
         previews: { desktop: '/previews/apphibrida-desktop.webp', mobile: '/previews/apphibrida-mobile.webp' },
+    },
+    {
+        id: 'huellitas',
+        title: 'Huellitas',
+        description: 'App nativa de Android para llevar la salud de las mascotas, publicada en Google Play.',
+        longDescription: 'App en Kotlin y Jetpack Compose para llevar vacunas, desparasitaciones, citas y urgencias de las mascotas. El seguro que aparece en ella es inventado. Proyecto universitario hecho con Nicolás Castrillón.',
+        status: 'Completado',
+        tags: ['Kotlin', 'Jetpack Compose', 'Android'],
+        githubUrl: 'https://github.com/FedericoChalaca/huellitas',
+        demoUrl: 'https://play.google.com/store/apps/details?id=com.huellitas.mascotas',
+        demoLabel: 'Ver en Google Play',
+    },
+    {
+        id: 'torre-brava',
+        title: 'Torre Brava',
+        description: 'Juego de arena en primera persona, con bots y duelos en línea de uno contra uno.',
+        longDescription: 'Defiendes tus tres torres e intentas derribar la del rey rojo antes de que se acabe el tiempo. Tiene tres arenas contra bots y un duelo en línea. Se juega en el navegador, mejor con el celular acostado, y está empaquetado para Android con Capacitor. Proyecto universitario.',
+        status: 'Completado',
+        tags: ['JavaScript', 'WebSocket', 'Cloudflare', 'Capacitor'],
+        demoUrl: 'https://nido-7.vercel.app/',
+        demoLabel: 'Jugar en el navegador',
+    },
+    {
+        id: 'corebound',
+        title: 'Corebound',
+        description: 'Simulador de minería para Roblox, abierto a mayores de 16 años.',
+        longDescription: 'Juego de minería en Roblox: picas, vendes, mejoras tu equipo y bajas cada vez más hondo. Incluye guardado de partida, clasificaciones y tienda dentro del juego. Está abierto a cuentas verificadas de mayores de 16 años.',
+        status: 'En Progreso',
+        tags: ['Roblox', 'Luau', 'Videojuego'],
+        demoUrl: 'https://www.roblox.com/games/95396881085587',
+        demoLabel: 'Ver en Roblox',
+    },
+    {
+        id: 'platino',
+        title: 'Platino',
+        description: 'Checklist web para conseguir todos los logros de un videojuego.',
+        longDescription: 'Lista de logros con guías en español, avance por rareza, buscador y filtros. El primer juego es Sifu, con sus 61 logros.',
+        status: 'En Progreso',
+        tags: ['JavaScript', 'HTML', 'CSS'],
+        demoUrl: 'https://platino-smoky.vercel.app/',
     },
     {
         id: 'pizzeria-arquitectura',
@@ -272,6 +406,16 @@ export const technologies: Technology[] = [
         ],
     },
     {
+        id: 'wordpress',
+        name: 'WordPress y Elementor',
+        logo: 'wordpress.svg',
+        work: ['Sitios y landings'],
+        benefit: 'Un sitio que tu equipo puede actualizar sin depender de un programador.',
+        proofs: [
+            { project: 'Alza Arquitectura', built: 'Sitio de ocho páginas con proyectos, servicios y equipo editables desde el panel.', url: 'https://alzaarq.com/' },
+        ],
+    },
+    {
         id: 'three',
         name: 'Three.js y Framer Motion',
         logo: 'threedotjs.svg',
@@ -279,6 +423,7 @@ export const technologies: Technology[] = [
         benefit: 'Animaciones y 3D para que tu marca se recuerde.',
         proofs: [
             { project: 'Bionary', built: 'El libro de los animales, una galería animada, y el retrato del inicio, con Framer Motion.', url: 'https://portafolio-bionary.vercel.app/' },
+            { project: 'Trazo', built: 'La figura 3D que se enciende a medida que mejoras tu prompt.', url: 'https://trazo-one-navy.vercel.app/' },
             { project: 'Este portafolio', built: 'El portátil 3D interactivo, el carrusel de proyectos y las animaciones de este mismo sitio.' },
         ],
     },
@@ -314,7 +459,7 @@ export const technologies: Technology[] = [
         work: ['Apps web', 'Sitios y landings'],
         benefit: 'Interfaces que responden al instante, como una app, sin recargar la página.',
         proofs: [
-            { project: 'Vuelta', built: 'App de domicilios de barrio con tres vistas: cliente, domiciliario y administrador.' },
+            { project: 'alavuelta', built: 'App de domicilios de barrio con cuatro vistas: cliente, domiciliario, tienda y administrador.' },
             { project: 'Bionary', built: 'Portafolio bilingüe con rutas e idiomas hechos a mano, sin librerías adicionales.', url: 'https://portafolio-bionary.vercel.app/' },
             { project: 'ERP Tienda de Ropa', built: 'Sistema de inventario, ventas, clientes y reportes.', url: 'https://github.com/Emanuel0428/Tienda-Ropa-ERP' },
             { project: 'BigoteS Pizzeria', built: 'Web de una pizzería con catálogo, carrito y gestión de pedidos.', url: 'https://github.com/FedericoChalaca/BigoteS-pizzeria' },
@@ -339,7 +484,7 @@ export const technologies: Technology[] = [
         work: ['Apps web', 'Backend y datos'],
         benefit: 'Menos errores en producción: muchos fallos se detectan antes de publicar.',
         proofs: [
-            { project: 'Vuelta', built: 'Toda la app de domicilios y sus funciones de servidor.' },
+            { project: 'alavuelta', built: 'Toda la app de domicilios y sus funciones de servidor.' },
             { project: 'Bionary', built: 'Todo el sitio, incluidas sus rutas y traducciones.', url: 'https://portafolio-bionary.vercel.app/' },
             { project: 'Este portafolio', built: 'Los componentes y datos de este sitio.' },
         ],
@@ -362,7 +507,7 @@ export const technologies: Technology[] = [
         benefit: 'Mapas interactivos dentro de tu app, con tecnología de código abierto.',
         proofs: [
             { project: 'The Good Trip', built: 'El mapa de la app de transporte.', url: 'https://www.thegoodtrip.online/' },
-            { project: 'Vuelta', built: 'Los mapas de la app de domicilios.' },
+            { project: 'alavuelta', built: 'Los mapas de la app de domicilios.' },
         ],
     },
     {
@@ -372,7 +517,7 @@ export const technologies: Technology[] = [
         work: ['Apps web', 'Backend y datos'],
         benefit: 'Cada cambio se prueba solo antes de publicarse, para no dañar lo que ya funciona.',
         proofs: [
-            { project: 'Vuelta', built: 'Las reglas de seguridad de la base de datos tienen tests automáticos.' },
+            { project: 'alavuelta', built: 'Las reglas de seguridad de la base de datos tienen tests automáticos.' },
             { project: 'Asistente Personal', built: '78 tests: si uno falla, no se publica.' },
         ],
     },
@@ -384,7 +529,7 @@ export const technologies: Technology[] = [
         benefit: 'Tu app avisa a tus usuarios aunque no la tengan abierta.',
         proofs: [
             { project: 'Entre Dos', built: 'Recordatorios con notificaciones push, correos con Resend y tareas programadas con Vercel Cron.', url: 'https://entredos-psi.vercel.app/' },
-            { project: 'Vuelta', built: 'Notificaciones con Firebase Cloud Messaging.' },
+            { project: 'alavuelta', built: 'Notificaciones con Firebase Cloud Messaging.' },
         ],
     },
     {
@@ -395,8 +540,18 @@ export const technologies: Technology[] = [
         benefit: 'Tu app se instala en el celular desde el navegador y se actualiza sin pasar por la tienda.',
         proofs: [
             { project: 'Entre Dos', built: 'La app de Android carga el sitio web: cada despliegue actualiza funciones sin subir una versión nueva.', url: 'https://entredos-psi.vercel.app/' },
-            { project: 'Vuelta', built: 'App instalable para clientes, domiciliarios y administración.' },
+            { project: 'alavuelta', built: 'App instalable para clientes, domiciliarios y administración.' },
             { project: 'Asistente Personal', built: 'Asistente con IA publicado como PWA, instalable en iPhone.' },
+        ],
+    },
+    {
+        id: 'kotlin',
+        name: 'Kotlin y Jetpack Compose',
+        logo: 'kotlin.svg',
+        work: ['Apps móviles'],
+        benefit: 'Apps nativas de Android, publicadas en Google Play.',
+        proofs: [
+            { project: 'Huellitas', built: 'App para llevar vacunas, citas y urgencias de las mascotas, publicada en Google Play.', url: 'https://play.google.com/store/apps/details?id=com.huellitas.mascotas', note: 'Proyecto universitario' },
         ],
     },
     {
@@ -417,7 +572,7 @@ export const technologies: Technology[] = [
         benefit: 'Tu cliente paga dentro de tu sitio, con medios de pago que ya usa en Colombia.',
         proofs: [
             { project: 'SILENT®', built: 'Tienda con catálogo, carrito y pago con Mercado Pago.', url: 'https://silentofficial-co.vercel.app/' },
-            { project: 'Vuelta', built: 'Pagos con Wompi integrados, hoy en modo de prueba.' },
+            { project: 'alavuelta', built: 'Pagos con Wompi integrados, hoy en modo de prueba.' },
         ],
     },
     {
@@ -427,7 +582,7 @@ export const technologies: Technology[] = [
         work: ['Backend y datos', 'Apps web'],
         benefit: 'Base de datos, sesiones y notificaciones sin montar ni mantener servidores.',
         proofs: [
-            { project: 'Vuelta', built: 'Base de datos Firestore, sesiones y notificaciones, con reglas de seguridad probadas.' },
+            { project: 'alavuelta', built: 'Base de datos Firestore, sesiones y notificaciones, con reglas de seguridad probadas.' },
         ],
     },
     {
@@ -507,7 +662,7 @@ export const technologies: Technology[] = [
 // Real numbers only: derived from the data above
 export const stats = [
     { value: projects.length + 1, label: 'Proyectos' }, // + Nimbo, which has its own space
-    { value: projects.filter((p) => p.demoUrl && p.demoUrl !== '#').length, label: 'Sitios en producción' },
+    { value: projects.filter((p) => p.demoUrl && !p.demoLabel).length, label: 'Sitios en producción' },
     { value: technologies.filter((t) => t.logo).length, label: 'Tecnologías' },
 ];
 

@@ -7,7 +7,7 @@ Portafolio personal, publicado en **https://portafolio-federico.vercel.app/**
 ## Qué tiene
 
 - **Inicio** con un laptop 3D interactivo (en celular entra primero una imagen y el 3D la reemplaza al interactuar).
-- **Proyectos:** carrusel de sitios en vivo con vista de escritorio y de celular, lista de proyectos de código, y un espacio propio para [Nimbo](https://github.com/FedericoChalaca/nimbo).
+- **Proyectos:** carrusel de proyectos destacados con vista de escritorio y de celular, lista de proyectos de código, y un espacio propio para [Nimbo](https://github.com/FedericoChalaca/nimbo).
 - **Índice:** botón "Índice" en la barra superior (y "Ver índice" en Proyectos) con las secciones y todos los proyectos numerados. Cada proyecto tiene su propio enlace, `#proyecto-<id>`: los del carrusel lo seleccionan y los demás bajan hasta su tarjeta.
 - **Tecnologías:** cada una dice para qué le sirve a un cliente y en qué proyecto real se usó.
 - **Contacto** con WhatsApp, correo, GitHub y LinkedIn.
@@ -25,7 +25,7 @@ Portafolio personal, publicado en **https://portafolio-federico.vercel.app/**
 
 Todo el contenido vive en `src/data/portfolio.ts`: datos personales, proyectos, Nimbo y tecnologías. Las secciones están en `src/sections/` y los componentes en `src/components/`.
 
-Las capturas del carrusel están en `public/previews/` (escritorio 960x600 y celular 390x844, en WebP). Un proyecto aparece en el carrusel solo si tiene `previews`; si no, va a la lista de "Más proyectos".
+Las capturas del carrusel están en `public/previews/` (escritorio 960x600 y celular 390x844, en WebP). Un proyecto aparece en el carrusel solo si tiene `previews`; si no, va a la lista de "Más proyectos". Los que no tienen enlace público, o son de otro negocio, llevan `caseStudy`: aviso, rol y qué hice.
 
 ## Propuestas
 

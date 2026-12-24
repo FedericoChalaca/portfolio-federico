@@ -1,13 +1,18 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { motion, AnimatePresence, useReducedMotion } from 'framer-motion';
 import type { PanInfo } from 'framer-motion';
-import { ChevronLeft, ChevronRight, ExternalLink, Github } from 'lucide-react';
+import { ChevronLeft, ChevronRight, ExternalLink, Github, MessageCircle } from 'lucide-react';
 import type { Project } from '../types';
+import { personalInfo } from '../data/portfolio';
 import { projectIdFromHash } from '../lib/projectNav';
 
 interface ShowcaseCarouselProps {
   projects: Project[];
 }
+
+/** Work without a public link: the visitor can ask about it instead. */
+const askUrl = (title: string) =>
+  `https://wa.me/57${personalInfo.phone}?text=${encodeURIComponent(`Hola Federico, vi ${title} en tu portafolio y quiero saber más.`)}`;
 
 /** Signed distance from the active slide, wrapped so the ring has no ends. */
 function wrapOffset(i: number, active: number, n: number) {
@@ -18,7 +23,7 @@ function wrapOffset(i: number, active: number, n: number) {
 }
 
 /**
- * ShowcaseCarousel - fanned deck of live sites. Each card shows the landing
+ * ShowcaseCarousel - fanned deck of featured projects. Each card shows the landing
  * page on a laptop (desktop capture) and a phone (mobile capture).
  */
 export const ShowcaseCarousel: React.FC<ShowcaseCarouselProps> = ({ projects }) => {
@@ -179,7 +184,17 @@ export const ShowcaseCarousel: React.FC<ShowcaseCarouselProps> = ({ projects }) 
           transition={{ duration: 0.25 }}
         >
           <h3 className="showcase-title">{current.title}</h3>
+          {current.caseStudy && <p className="case-note">{current.caseStudy.note}</p>}
           <p className="showcase-desc">{current.longDescription}</p>
+          {current.caseStudy && (
+            <div className="case-study">
+              <p><strong>Mi rol:</strong> {current.caseStudy.role}</p>
+              <p><strong>Qué hice:</strong></p>
+              <ul>
+                {current.caseStudy.did.map((d) => <li key={d}>{d}</li>)}
+              </ul>
+            </div>
+          )}
           <div className="project-tags showcase-tags">
             {current.tags.map((tag) => (
               <span key={tag} className="project-tag">{tag}</span>
@@ -188,7 +203,12 @@ export const ShowcaseCarousel: React.FC<ShowcaseCarouselProps> = ({ projects }) 
           <div className="project-links showcase-links">
             {current.demoUrl && (
               <a href={current.demoUrl} target="_blank" rel="noopener noreferrer" className="project-link-demo">
-                <ExternalLink size={15} /> Ver sitio
+                <ExternalLink size={15} /> {current.demoLabel ?? 'Ver sitio'}
+              </a>
+            )}
+            {!current.demoUrl && !current.githubUrl && (
+              <a href={askUrl(current.title)} target="_blank" rel="noopener noreferrer" className="project-link">
+                <MessageCircle size={16} /> Pregúntame por este proyecto
               </a>
             )}
             {current.githubUrl && (
@@ -378,6 +398,26 @@ export const ShowcaseCarousel: React.FC<ShowcaseCarouselProps> = ({ projects }) 
           line-height: 1.7;
           margin-bottom: 16px;
         }
+        .case-note {
+          display: inline-block;
+          padding: 4px 12px;
+          margin-bottom: 12px;
+          border-radius: var(--radius-full);
+          border: 1px solid var(--color-border);
+          font-size: 0.8rem;
+          font-weight: 500;
+          color: var(--color-text-secondary);
+        }
+        .case-study {
+          max-width: 480px;
+          margin: 0 auto 20px;
+          text-align: left;
+          font-size: 0.95rem;
+          line-height: 1.6;
+          color: var(--color-text-secondary);
+        }
+        .case-study strong { color: var(--color-text); font-weight: 600; }
+        .case-study ul { margin: 4px 0 0; padding-left: 20px; list-style: disc; }
         .showcase-tags { justify-content: center; margin-bottom: 20px; }
         .showcase-links { justify-content: center; }
         @media (max-width: 768px) {

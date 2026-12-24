@@ -7,12 +7,12 @@ import { PersonalAi } from '../components/PersonalAi';
 import { projects } from '../data/portfolio';
 import { OPEN_INDEX_EVENT, projectCount, scrollToProject } from '../lib/projectNav';
 
-// Live sites with captures go in the carousel; the rest get a compact list
+// Projects with captures go in the carousel; the rest get a compact list
 const showcaseProjects = projects.filter((p) => p.previews);
 const moreProjects = projects.filter((p) => !p.previews);
 
 /**
- * Projects - the carousel of live sites, a compact list for everything else, and Nimbo's own space.
+ * Projects - the carousel of featured projects, a compact list for everything else, and Nimbo's own space.
  */
 export const Projects: React.FC = () => {
   // #proyecto-<id>: scroll to that project when the address changes, and once on load for shared links
@@ -29,7 +29,7 @@ export const Projects: React.FC = () => {
       <SectionHeader
         title="Trabajo"
         highlight="Real"
-        subtitle="Sitios en producción que puedes abrir ahora mismo, y el resto de mis proyectos."
+        subtitle="Sitios, apps y juegos que he construido, y qué hice en cada uno."
       />
 
       <div className="projects-index-cta">
@@ -42,7 +42,7 @@ export const Projects: React.FC = () => {
 
       <div className="more-projects">
         <h3 className="more-title">Más proyectos</h3>
-        <p className="more-subtitle">Código abierto, proyectos académicos y trabajos sin sitio público.</p>
+        <p className="more-subtitle">Apps, juegos, código abierto y proyectos académicos.</p>
 
         <div className="more-grid">
           {moreProjects.map((project) => (
@@ -62,7 +62,7 @@ export const Projects: React.FC = () => {
               <div className="project-links">
                 {project.demoUrl && (
                   <a href={project.demoUrl} target="_blank" rel="noopener noreferrer" className="project-link">
-                    <ExternalLink size={15} /> Ver sitio
+                    <ExternalLink size={15} /> {project.demoLabel ?? 'Ver sitio'}
                   </a>
                 )}
                 {project.githubUrl && (
