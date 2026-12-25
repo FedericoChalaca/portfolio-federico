@@ -6,17 +6,21 @@
     <meta name="theme-color" content="#69c3ff" />
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
-    <meta name="description" content="Batallas de criaturas para aprender a contar, sumar, restar y comparar." />
+    <meta name="description" content="Una aventura con criaturas para aprender a contar, sumar, restar y comparar." />
     <link rel="icon" type="image/png" href="./icons/icono-192.png" />
     <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
     <title>Batallitas</title>
-    <script type="module" crossorigin src="./assets/index-BgUK0FhE.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-CspLMIVw.css">
+    <script type="module" crossorigin src="./assets/index-Dg1abGGM.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-pFnzRY7I.css">
   <link rel="manifest" href="./manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="./registerSW.js"></script></head>
   <body>
     <div id="juego"></div>
+    <!-- Lo que dice la voz, escrito. Lo llena src/voz/subtitulos.ts -->
+    <div id="subtitulos" hidden></div>
     <!-- Aviso sin texto para girar el celular a horizontal -->
     <div id="girar" aria-hidden="true"><div class="telefono"></div></div>
+    <!-- Para los papás, al lado del candado, cuando se acaba el tiempo -->
+    <p id="aviso-papas" hidden>Papás: para seguir jugando, mantengan el candado 3 segundos →</p>
     <div id="papas" hidden></div>
   </body>
 </html>
